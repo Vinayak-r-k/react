@@ -1,0 +1,31 @@
+.register form{
+    width:30%;
+    margin: auto;
+    background-color: white;
+    padding: 40px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    border-radius: 20px;
+}
+.register form input{
+    width: 90%;
+    margin-bottom: 20px;
+    border: 1px solid rgb(142, 142, 142);
+    padding: 20px;
+    border-radius: 10px;
+}
+.register form label{
+    display: block;
+    margin-bottom: 20px;
+}
+.register div{
+background-color: rgba(244, 244, 244, 0.437);
+}
+.register form p{
+    margin-left: 30%;
+    display: inline-block;
+}
+.register form a{
+    text-decoration: none;
+    color: rgb(7, 7, 198);
+}
